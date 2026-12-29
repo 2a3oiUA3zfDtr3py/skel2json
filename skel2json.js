@@ -2500,7 +2500,7 @@ position = 0;
 						setVarint(tmp[i], "offset", 0, true);
 						tmp[i]["vertices"] = new Array(m);
 						for (let j = 0; j < m; j++)
-							tmp[i]["vertices"][j] = readFloat();
+							tmp[i]["vertices"][j] = size_scale * readFloat();
 					}
 					g2(tmp, i, frameCount, 1);
 				}
